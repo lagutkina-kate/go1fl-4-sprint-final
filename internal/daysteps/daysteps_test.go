@@ -173,7 +173,7 @@ func (suite *DayStepsTestSuite) TestParsePackage() {
 			wantErr:      true,
 		},
 		{
-			name:         "неверная продолжительность - отрицательное значение",
+			name:         "неверная продолжительность - отрицательн6ое значение",
 			input:        "678,-1h30m",
 			wantSteps:    0,
 			wantDuration: 0,
